@@ -1,8 +1,10 @@
+**[⬇ 点击直接下载「熄屏时间」v1.1 APK](https://github.com/Markjinli/ScreenTimeout/releases/download/v1.1/ScreenTimeout-1.1.apk)**
+
 # 熄屏时间 ScreenTimeout
 
 Android 6.0 及以上的熄屏时长设置工具。无需联网、Root 或 Shizuku。
 
-从 [Releases](https://github.com/Markjinli/ScreenTimeout/releases/latest) 下载 APK。首次打开请允许修改系统设置，返回后选择预设或输入小时和分钟。选择 10 分钟即可恢复原机常用值。
+首次打开请允许修改系统设置，返回后选择预设或输入小时和分钟。选择 10 分钟即可恢复原机常用值。
 
 - 前台每 3 秒读取系统设置，显示下一次刷新的倒计时。切到后台暂停，返回立即刷新。
 - 支持 1 分钟到 596 小时 31 分钟。受系统毫秒整数范围限制，无法设置 999 小时。
